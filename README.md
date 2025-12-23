@@ -26,3 +26,4 @@ Magpie 是一个为 [Xboard](https://github.com/cedar2025/Xboard) 面板设计�
 
 - **主题色 (`theme_color`)**: 选择主题的主色调，支持 `default` (默认) 和 `black` (黑色)。
 - **背景图片 URL (`background_url`)**: 自定义登录页和背景的图片地址。
+- Try your best to not get detected!
